@@ -2,14 +2,14 @@
   "source": "candere.com",
   "sourceUrl": "https://www.candere.com/gold-rate-today/mumbai",
   "city": "Mumbai",
-  "rateDate": "Dec 04, 2026",
-  "fetchedAt": "2026-12-04T16:18:28Z",
+  "rateDate": "Dec 05, 2026",
+  "fetchedAt": "2026-12-05T16:29:57Z",
   "unit": "INR per gram",
   "perGram": {
-    "k24_999": 12724.0,
-    "k24_995": 12673.05,
-    "k22": 11655.0,
-    "k18": 9543.0,
-    "k14": 7418.0
+    "k24_999": 13210.0,
+    "k24_995": 13157.11,
+    "k22": 12100.0,
+    "k18": 9908.0,
+    "k14": 7701.0
   }
 }
